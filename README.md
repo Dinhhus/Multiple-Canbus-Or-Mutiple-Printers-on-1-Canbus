@@ -11,4 +11,6 @@ In other Printers
     [mcu]
     canbus_uuid: a530b159c082
     canbus_interface: can1
+Co the dat ten cho canbus
 
+https://klipper.discourse.group/t/setting-up-udev-rules-for-multiple-canbus-interfaces/16211/9
