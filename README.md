@@ -2,7 +2,13 @@
 
 https://klipper.discourse.group/t/multiple-printers-on-a-single-can-bus-a-cautionary-tale/19750/7
 
-[mcu]
-canbus_uuid: a7ab2988109b #Cu gan vao may
-canbus_interface: can0
+    [mcu]
+    canbus_uuid: a7ab2988109b #Cu gan vao may
+    canbus_interface: can0
+
+In other Printers
+
+    [mcu]
+    canbus_uuid: a530b159c082
+    canbus_interface: can1
 
